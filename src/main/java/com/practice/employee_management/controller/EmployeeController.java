@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class EmployeeController {
 	@GetMapping("api/employees")
 	public String getEmployees() {
-		return "Employee API is working from MAin";
+		return "Employee API is working from feature";
 	}
 
 }
